@@ -1,5 +1,5 @@
 for older versions, change -lpolarssl to -lmbedtls in src/Makefile
-for more recent versions, change SSLLIB = polarssl to SSLLIB = mbedtls in src/Makefile  
+for more recent versions, either run make -e SSLIB=mbedtls or change SSLIB = polarssl to SSLIB = mbedtls in src/Makefile  
 
 Take note when compiling dislocker with mbedtls libraries pre-installed it may or must require a change in the cmake configuration for mbedtls, follewed by a recompilation and reinstallation obviously.  
 
