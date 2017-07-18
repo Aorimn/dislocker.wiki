@@ -1,8 +1,9 @@
-For older versions, change -lpolarssl to -lmbedtls in src/Makefile.  
+For older versions, change "-lpolarssl" to "-lmbedtls" in src/Makefile.  
+
 For more recent versions, either run:  
 `make -e SSLIB=mbedtls`, or change "SSLIB = polarssl" to "SSLIB = mbedtls" in src/Makefile.  
 
-Take note when compiling dislocker with mbedtls libraries pre-installed it may or must require a change in the cmake configuration for mbedtls, followed by a recompilation and reinstallation obviously.  
+Take note when compiling dislocker with mbedtls libraries pre-installed it may or must require a change in the cmake configuration for mbedtls, followed by a recompilation and re-installation obviously.  
 
 [ change ] in file CMakeLists append "-fPIC" to the CMAKE_C_FLAGS_... line for the GNUCC or CLANG, do this for the default CMAKE_C_FLAGS and the CMAKE_C_FLAGS_RELEASE at minimum, append for other options as applicable.  
 
